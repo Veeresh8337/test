@@ -36,7 +36,7 @@ export const Navigation = () => {
             <div className="w-10 h-10 rounded-full bg-gradient-to-br from-primary to-purple-glow flex items-center justify-center group-hover:glow-gold transition-all duration-300">
               <span className="text-xl text-primary-foreground">✧</span>
             </div>
-            <span className="font-serif text-xl font-semibold text-foreground">Celestia</span>
+            <span className="font-serif text-xl font-semibold text-foreground">AstroCare</span>
           </a>
 
           {/* Desktop Navigation */}
